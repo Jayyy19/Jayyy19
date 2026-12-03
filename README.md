@@ -1,34 +1,48 @@
-# Jayy | DevOps & Systems Engineering 🛠️
+# 👋 Hello, friends!
 
-Highly motivated developer focused on building high-performance backend systems with **Go** and managing robust infrastructure via **Linux** and **Cloud Native** ecosystems. Currently dedicated to mastering automation and bridging the gap between development and operations.
+🥷 I'm **Jayy** — a DevOps & Systems Engineering enthusiast
 
----
+🌱 Currently building high-performance backend systems with **Go** and managing infrastructure via **Linux** and **Cloud Native** ecosystems
 
-### 🔧 Technical Ecosystem
-
-* **Languages:** Golang (Core Focus), Python (Automation), Bash (Scripting)
-* **Linux & Kernel:** Arch Linux, Process Management, Systemd, File Systems
-* **DevOps Tools:** Git/GitHub, Docker (Learning), CI/CD Fundamentals
-* **Development:** VS Code, Vim, Terminal
----
-
-### 🏗️ What I'm Building & Mastering
-
-* **System Tooling:** Developing CLI utilities in **Go** to automate routine Linux tasks.
-* **Architecture:** Studying Go concurrency patterns (**Goroutines & Channels**) for high-performance systems.
-* **Open Source:** Actively preparing for the **LFX Mentorship** by contributing to CNCF and Linux Foundation projects.
+💞 Looking to collaborate on **Go, CLI tooling, and CNCF / Linux Foundation open-source projects**
 
 ---
 
-### 🎯 2026 Objectives
-- [ ] **Q1** Contribute 10+ PRs to Upstream Go/DevOps projects.
-- [ ] **Q2:** Achieve Linux Foundation Certification (CKA or LFCS).
-- [ ] **Q3:** Deploy a full-stack Go application using a containerized CI/CD pipeline.
+### 🛠 Languages and Tools
+
+<p align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/go/go-original-wordmark.svg" alt="Go" width="40" height="40"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" width="40" height="40"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" alt="Bash" width="40" height="40"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" alt="Linux" width="40" height="40"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/archlinux/archlinux-original.svg" alt="Arch Linux" width="40" height="40"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" alt="Docker" width="40" height="40"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-plain.svg" alt="Kubernetes" width="40" height="40"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git" width="40" height="40"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/githubactions/githubactions-original.svg" alt="CI/CD" width="40" height="40"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vim/vim-original.svg" alt="Vim" width="40" height="40"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" alt="VS Code" width="40" height="40"/>
+</p>
+
+---
+
+### 📊 Stats
+
+<p align="left">
+  <img src="https://github-readme-stats.vercel.app/api?username=Jayyy19&show_icons=true&hide_border=false" alt="Jayyy19" />
+</p>
+
+<p align="left">
+  <img src="https://streak-stats.demolab.com/?user=Jayyy19" alt="Jayyy19 Streak" />
+</p>
+
+<p align="left">
+  <img src="https://komarev.com/ghpvc/?username=Jayyy19&label=PROFILE%20VIEWS&color=0e75b6&style=flat" alt="Profile Views" />
+</p>
 
 ---
 
 ### 📫 Connect with Me
-* **GitHub:** [github.com/Jayyy19](https://github.com/Jayyy19)
-* **X:** [https://x.com/witthh_jayy](https://x.com/witthh_jayy)
 
-`"Automate everything. Document the rest."`
+- **GitHub:** [github.com/Jayyy19](https://github.com/Jayyy19)
+- **X:** [x.com/witthh_jayy](https://x.com/witthh_jayy)
