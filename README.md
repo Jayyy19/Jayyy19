@@ -44,5 +44,16 @@
 
 ### 📫 Connect with Me
 
-- **GitHub:** [github.com/Jayyy19](https://github.com/Jayyy19)
-- **X:** [x.com/witthh_jayy](https://x.com/witthh_jayy)
+<h2 align="center">Connect with me</h2>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/jay-salunke-62584533a">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://x.com/witthh_jayy">
+    <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" />
+  </a>
+  <a href="https://github.com/Jayyy19">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+</p>
